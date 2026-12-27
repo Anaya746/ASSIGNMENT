@@ -1,7 +1,7 @@
 # ASSIGNMENT - Web Development
 
 This repository contains Assignment 1 to 18.
-All assignments are made using HTML and CSS.
+All assignments are made using HTML.
 
 ## How to open
 Open any file like assignment-1.html
